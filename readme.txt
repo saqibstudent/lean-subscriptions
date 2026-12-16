@@ -1,5 +1,5 @@
 === Lean Subscriptions for WooCommerce ===
-Contributors: expertwebdeveloper
+Contributors: saqibewd
 Donate link: https://expertwebdeveloper.com/lean-subscriptions/
 Tags: subscriptions, recurring payments, stripe, woocommerce, memberships
 Requires at least: 6.2
