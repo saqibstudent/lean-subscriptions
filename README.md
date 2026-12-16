@@ -1,11 +1,16 @@
-# Lean Subscriptions for WooCommerce
+# Lean Subscriptions Lite for WooCommerce
 
 Sell monthly and yearly subscriptions in WooCommerce, with Stripe doing the billing. Stripe runs the schedule, retries failed cards and stores card details. WooCommerce keeps a normal order for every payment, so your emails, reports and invoices keep working.
 
-Free and open source under the GPL. Running live on [bricksaistudio.com](https://bricksaistudio.com/pricing/).
+This is **Lite (version 1.1)**: open source under the GPL, yours to use on any number of sites.
 
-**Website, screenshots and full documentation:** https://expertwebdeveloper.com/lean-subscriptions/
-**Download the latest release:** [Releases](../../releases) or [expertwebdeveloper.com](https://expertwebdeveloper.com/lean-subscriptions/)
+> ### Want the full version?
+> **[Lean Subscriptions 1.2+](https://leanextensions.com/plugins/subscriptions/)** adds the shared Lean dashboard, Product Add-Ons on subscription products (charges join the subscription or the first payment), new developer hooks, automatic updates inside WordPress and support from the developer within 24 hours.
+>
+> It's part of **[Lean Extensions](https://leanextensions.com/)**: 12 WooCommerce plugins (Memberships, Bookings, Invoices, B2B and more) for a quarter of the price of the official ones. [Compare Lite and the full version](#lite-vs-full)
+
+**Documentation:** https://leanextensions.com/docs/subscriptions/
+**Download Lite:** [Releases](../../releases)
 
 ## Features
 
@@ -40,7 +45,7 @@ Most subscription plugins run the whole billing schedule from WordPress cron job
 4. In the Stripe Dashboard, open **Settings → Billing → Customer portal** and press **Save** once.
 5. Edit a simple product and tick **Subscription** in the General tab.
 
-Full guide: https://expertwebdeveloper.com/lean-subscriptions/#setup
+Full guide: https://leanextensions.com/docs/subscriptions/
 
 ## Shortcode and links
 
@@ -84,7 +89,6 @@ uninstall.php                 Clean removal
 Bug reports, feature ideas and pull requests are all welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Ideas we would love help with:
 
 - Plan switching with proration
-- Member-only content tied to an active subscription
 - Coupons that apply to renewals
 - Email notifications for upcoming renewals
 - Translations
@@ -93,9 +97,23 @@ Bug reports, feature ideas and pull requests are all welcome. See [CONTRIBUTING.
 
 Please report security issues privately, not in a public issue. See [SECURITY.md](SECURITY.md).
 
-## Support and custom work
+## Lite vs full
 
-Need it set up on your store, subscribers moved over from another plugin, or a custom feature built? Lean Subscriptions is built and maintained by [Expert Web Developer](https://expertwebdeveloper.com/contact/).
+| | Lite (this repo) | [Full version](https://leanextensions.com/plugins/subscriptions/) |
+|---|---|---|
+| Monthly, yearly, weekly and daily billing on Stripe | Yes | Yes |
+| Renewal orders, failed-payment retries, My Account | Yes | Yes |
+| Shortcode and checkout links | Yes | Yes |
+| Lean dashboard shared with other Lean plugins | No | Yes |
+| Product Add-Ons on subscription products | No | Yes |
+| Members-only access with [Lean Memberships](https://leanextensions.com/plugins/memberships/) | No | Yes |
+| Automatic updates in WordPress | No | Yes |
+| Support from the developer within 24 hours | Community (GitHub issues) | Yes |
+| Price | No charge | From £54 a year, or a one-off lifetime licence |
+
+## Support
+
+Questions and bug reports for Lite: open a [GitHub issue](../../issues). For the full version, email support@leanextensions.com.
 
 ## License
 
