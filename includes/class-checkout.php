@@ -21,7 +21,7 @@ class LSUB_Checkout {
 	public static function route(): void {
 		// phpcs:disable WordPress.Security.NonceVerification.Recommended
 		if ( isset( $_GET['lsub_subscribe'] ) ) {
-			self::start( absint( $_GET['lsub_subscribe'] ), 'year' === ( $_GET['billing'] ?? '' ) ? 'year' : 'default' );
+			self::start( absint( $_GET['lsub_subscribe'] ), 'year' === sanitize_key( wp_unslash( $_GET['billing'] ?? '' ) ) ? 'year' : 'default' );
 		}
 		if ( isset( $_GET['lsub_return'] ) ) {
 			self::finish( sanitize_text_field( wp_unslash( $_GET['lsub_return'] ) ) );

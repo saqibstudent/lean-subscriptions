@@ -39,7 +39,6 @@ add_action( 'before_woocommerce_init', function () {
 } );
 
 add_action( 'plugins_loaded', function () {
-	load_plugin_textdomain( 'lean-subscriptions', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
 	if ( ! class_exists( 'WooCommerce' ) ) {
 		add_action( 'admin_notices', function () {
 			if ( current_user_can( 'activate_plugins' ) ) {

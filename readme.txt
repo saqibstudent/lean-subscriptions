@@ -26,6 +26,19 @@ Turn any simple product into a subscription in two clicks. Customers pick monthl
 * Test mode with its own test key
 * Developer hooks for every lifecycle event
 
+== External services ==
+
+This plugin connects to **Stripe** (https://stripe.com), a third-party payment service, because Stripe processes the subscription payments. Nothing is sent until you add a Stripe secret key in WooCommerce → Subscriptions (or the WooCommerce Stripe Payment Gateway plugin provides one).
+
+What is sent and when:
+
+* When a customer clicks Subscribe: the product name, price, billing period, trial length, the customer's email address and your site's return URLs are sent to the Stripe API (api.stripe.com) to create a Stripe Checkout session. The customer then enters their payment details on Stripe's own checkout page.
+* When you click "Connect webhook": your site's webhook URL is registered with Stripe so Stripe can notify your site about payments.
+* When Stripe sends a webhook, and once a day: the plugin asks Stripe for the current state of each subscription (status, period end, invoices) to keep WooCommerce in sync.
+* When a customer or admin cancels, resumes or updates a card: the matching request is sent to Stripe, and customers may be sent to Stripe's hosted Customer Portal.
+
+Card details never reach your site. Stripe's terms of service: https://stripe.com/legal/ssa. Stripe's privacy policy: https://stripe.com/privacy.
+
 == Setup (5 minutes) ==
 
 1. Install and activate. You need WooCommerce and a Stripe account (the WooCommerce Stripe Payment Gateway plugin is supported but not required).

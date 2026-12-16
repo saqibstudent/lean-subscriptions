@@ -68,8 +68,8 @@ class LSUB_Account {
 			if ( 'cancelled' === $status ) {
 				echo '&ndash;';
 			} elseif ( 'pending-cancel' === $status ) {
-				/* translators: %s: date */
 				$ends = (int) $sub->meta( 'ends_at' ) ?: $next;
+				/* translators: %s: date the subscription ends */
 				echo esc_html( sprintf( __( 'Ends %s', 'lean-subscriptions' ), $ends ? date_i18n( wc_date_format(), $ends ) : '' ) );
 			} else {
 				echo esc_html( $next ? date_i18n( wc_date_format(), $next ) : '' );
@@ -89,11 +89,12 @@ class LSUB_Account {
 	}
 
 	public static function actions(): void {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- the nonce is verified below, once the action and subscription are known.
 		if ( empty( $_GET['lsub_action'] ) || empty( $_GET['sub'] ) || ! is_user_logged_in() ) {
 			return;
 		}
-		$action = sanitize_key( wp_unslash( $_GET['lsub_action'] ) );
-		$sub    = LSUB_Subscription::get( absint( $_GET['sub'] ) );
+		$action = sanitize_key( wp_unslash( $_GET['lsub_action'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- verified below.
+		$sub    = LSUB_Subscription::get( absint( $_GET['sub'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- verified on the next line.
 		$back   = wc_get_account_endpoint_url( 'subscriptions' );
 		if ( ! $sub || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_GET['_wpnonce'] ?? '' ) ), 'lsub_' . $action . '_' . $sub->get_id() ) ) {
 			return;

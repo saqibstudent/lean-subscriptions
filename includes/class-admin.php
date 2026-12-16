@@ -24,10 +24,10 @@ class LSUB_Admin {
 
 	public static function notice(): void {
 		// phpcs:disable WordPress.Security.NonceVerification.Recommended
-		if ( empty( $_GET['lsub_msg'] ) || 'lsub' !== ( $_GET['page'] ?? '' ) ) {
+		if ( empty( $_GET['lsub_msg'] ) || 'lsub' !== sanitize_key( wp_unslash( $_GET['page'] ?? '' ) ) ) {
 			return;
 		}
-		$type = 'error' === ( $_GET['lsub_type'] ?? '' ) ? 'error' : 'success';
+		$type = 'error' === sanitize_key( wp_unslash( $_GET['lsub_type'] ?? '' ) ) ? 'error' : 'success';
 		echo '<div class="notice notice-' . esc_attr( $type ) . '"><p>' . esc_html( sanitize_text_field( wp_unslash( $_GET['lsub_msg'] ) ) ) . '</p></div>';
 		// phpcs:enable
 	}
@@ -130,7 +130,7 @@ class LSUB_Admin {
 			wp_die( 'Forbidden' );
 		}
 		$s         = LSUB_Stripe::settings();
-		$s['mode'] = 'test' === ( $_POST['mode'] ?? '' ) ? 'test' : 'live';
+		$s['mode'] = 'test' === sanitize_key( wp_unslash( $_POST['mode'] ?? '' ) ) ? 'test' : 'live';
 		foreach ( [ 'live_secret' => 'sk_live_', 'test_secret' => 'sk_test_' ] as $k => $prefix ) {
 			$v = trim( sanitize_text_field( wp_unslash( $_POST[ $k ] ?? '' ) ) );
 			if ( '' === $v ) {
