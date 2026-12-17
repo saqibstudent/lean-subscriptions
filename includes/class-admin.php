@@ -111,13 +111,13 @@ class LSUB_Admin {
 			</form>
 			<p class="description"><?php esc_html_e( 'For “Update card” to work, save your Customer portal settings once in the Stripe Dashboard (Settings → Billing → Customer portal).', 'lean-subscriptions' ); ?></p>
 
-			<?php $help = 'https://expertwebdeveloper.com/contact/?utm_source=lean-subscriptions&utm_medium=plugin&utm_campaign=settings'; ?>
+			<?php $help = 'https://leanextensions.com/plugins/subscriptions/?utm_source=lean-subscriptions-lite&utm_medium=plugin&utm_campaign=settings'; ?>
 			<div style="margin-top:32px;max-width:760px;padding:18px 20px;background:#fff;border:1px solid #c3c4c7;border-radius:6px">
-				<h2 style="margin:0 0 6px"><?php esc_html_e( 'Want this set up for you?', 'lean-subscriptions' ); ?></h2>
-				<p style="margin:0 0 12px"><?php esc_html_e( 'Lean Subscriptions is built and maintained by Expert Web Developer. I can connect Stripe, create your plans, test a full renewal before you go live, move subscribers over from another plugin, or build custom features such as plan switching, member areas or licence keys.', 'lean-subscriptions' ); ?></p>
+				<h2 style="margin:0 0 6px"><?php esc_html_e( 'Need more than Lite?', 'lean-subscriptions' ); ?></h2>
+				<p style="margin:0 0 12px"><?php esc_html_e( 'Lean Subscriptions Lite is made by Lean Extensions. The full Lean Subscriptions adds more features, works with Lean Memberships and comes with support from the developers within 24 hours.', 'lean-subscriptions' ); ?></p>
 				<p style="margin:0">
-					<a class="button button-primary" href="<?php echo esc_url( $help ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Ask about setup or custom work', 'lean-subscriptions' ); ?></a>
-					&nbsp; <a href="<?php echo esc_url( 'https://expertwebdeveloper.com/lean-subscriptions/?utm_source=lean-subscriptions&utm_medium=plugin&utm_campaign=docs' ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Read the documentation', 'lean-subscriptions' ); ?></a>
+					<a class="button button-primary" href="<?php echo esc_url( $help ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'See the full version', 'lean-subscriptions' ); ?></a>
+					&nbsp; <a href="<?php echo esc_url( 'https://leanextensions.com/docs/subscriptions/?utm_source=lean-subscriptions-lite&utm_medium=plugin&utm_campaign=docs' ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Read the documentation', 'lean-subscriptions' ); ?></a>
 				</p>
 			</div>
 		</div>

@@ -3,12 +3,12 @@
  * Plugin Name:       Lean Subscriptions for WooCommerce
  * Description:       Recurring products for WooCommerce, billed by Stripe. Subscription records, renewal orders, customer self-service and lifecycle hooks — without the heavyweight stack.
  * Version:           1.1.1
- * Plugin URI:        https://expertwebdeveloper.com/lean-subscriptions/
+ * Plugin URI:        https://leanextensions.com/plugins/subscriptions/
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
- * Author:            Expert Web Developer
- * Author URI:        https://expertwebdeveloper.com/
+ * Author:            Lean Extensions
+ * Author URI:        https://leanextensions.com/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       lean-subscriptions
@@ -74,8 +74,8 @@ add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), function ( $li
 } );
 add_filter( 'plugin_row_meta', function ( $meta, $file ) {
 	if ( plugin_basename( LSUB_FILE ) === $file ) {
-		$meta[] = '<a href="https://expertwebdeveloper.com/lean-subscriptions/?utm_source=lean-subscriptions&amp;utm_medium=plugin&amp;utm_campaign=plugins-list" target="_blank" rel="noopener">' . esc_html__( 'Documentation', 'lean-subscriptions' ) . '</a>';
-		$meta[] = '<a href="https://expertwebdeveloper.com/contact/?utm_source=lean-subscriptions&amp;utm_medium=plugin&amp;utm_campaign=plugins-list" target="_blank" rel="noopener"><strong>' . esc_html__( 'Hire a developer', 'lean-subscriptions' ) . '</strong></a>';
+		$meta[] = '<a href="https://leanextensions.com/docs/subscriptions/?utm_source=lean-subscriptions-lite&amp;utm_medium=plugin&amp;utm_campaign=plugins-list" target="_blank" rel="noopener">' . esc_html__( 'Documentation', 'lean-subscriptions' ) . '</a>';
+		$meta[] = '<a href="https://leanextensions.com/plugins/subscriptions/?utm_source=lean-subscriptions-lite&amp;utm_medium=plugin&amp;utm_campaign=plugins-list" target="_blank" rel="noopener"><strong>' . esc_html__( 'Full version', 'lean-subscriptions' ) . '</strong></a>';
 	}
 	return $meta;
 }, 10, 2 );

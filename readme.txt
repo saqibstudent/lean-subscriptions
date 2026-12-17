@@ -1,6 +1,6 @@
 === Lean Subscriptions for WooCommerce ===
 Contributors: saqibewd
-Donate link: https://expertwebdeveloper.com/lean-subscriptions/
+Donate link: https://leanextensions.com/plugins/subscriptions/
 Tags: subscriptions, recurring payments, stripe, woocommerce, memberships
 Requires at least: 6.2
 Tested up to: 7.2
@@ -83,7 +83,7 @@ Renewal orders carry the meta `_lsub_renewal = yes` so fulfilment code can skip 
 
 == Support and custom work ==
 
-Need it set up, subscribers migrated from another plugin, or a custom feature (plan switching, member areas, licence keys)? Lean Subscriptions is built by Expert Web Developer: https://expertwebdeveloper.com/contact/
+Need more? The full Lean Subscriptions, with Lean Memberships and support within 24 hours, is at https://leanextensions.com/plugins/subscriptions/
 
 == FAQ ==
 
@@ -97,7 +97,7 @@ Anything Stripe Checkout supports for recurring payments in your country (cards,
 No. If it is installed, its keys are reused. Otherwise paste your Stripe secret key in WooCommerce → Subscriptions.
 
 = Is it free? =
-Yes, free and open source under the GPL. Documentation and support: https://expertwebdeveloper.com/lean-subscriptions/
+Yes, free and open source under the GPL. Documentation: https://leanextensions.com/docs/subscriptions/
 
 = Does it store card details? =
 No. Cards are stored by Stripe. Your site never sees them.
